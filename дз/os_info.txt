@@ -1,0 +1,4 @@
+OS info is 
+uname_result(system='Windows', node='DESKTOP-KHI1MQB', release='11', version='10.0.26200', machine='AMD64')
+
+Python version is 3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)] ('64bit', 'WindowsPE')
